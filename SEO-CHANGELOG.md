@@ -23,9 +23,9 @@
 | الخدمة | رابط صفحة مكة المكرمة | رابط صفحة مدينة جدة |
 |---|---|---|
 | المركز الشامل للمعلم | /services/painting-makkah.html | /services/painting-jeddah.html |
-| دهانات داخلية وبوية شقق | /services/interior-painting-makkah.html | /services/interior-painting-jeddah.html |
+| دهانات داخلية وبوية شقق | /services/makkah-interior-painter.html | /services/interior-painting-jeddah.html |
 | دهانات خارجية وبروفايل واجهات | /services/exterior-painting-makkah.html | /services/exterior-painting-jeddah.html |
-| جبس بورد وأسقف مستعارة | /services/gypsum-board-makkah.html | /services/gypsum-board-jeddah.html |
+| جبس بورد وأسقف مستعارة | /services/makkah-gypsum-decor.html | /services/gypsum-board-jeddah.html |
 | ديكورات بديل رخام وخشب وفوم | /services/decor-makkah.html | /services/decor-jeddah.html |
 | ترميم منازل وفلل وعمائر | /services/renovation-makkah.html | /services/renovation-jeddah.html |
 | مقاول تشطيب تسليم مفتاح | /services/finishing-makkah.html | /services/finishing-jeddah.html |
@@ -40,6 +40,6 @@
    - فحص عنوان URL لـ `https://salehmakkah.com/` وطلب الفهرسة أولاً ليقرأ الزاحف البطاقات والروابط الداخلية الجديدة.
    - إعادة إرسال خريطة الموقع `https://salehmakkah.com/sitemap.xml`.
    - فحص الرابطين غير المفهرسين:
-     - `https://salehmakkah.com/services/gypsum-board-makkah.html`
-     - `https://salehmakkah.com/services/interior-painting-makkah.html`
+     - `https://salehmakkah.com/services/makkah-gypsum-decor.html`
+     - `https://salehmakkah.com/services/makkah-interior-painter.html`
      والضغط على **"طلب الفهرسة" (Request Indexing)** بعد التأكد من Live Test.
